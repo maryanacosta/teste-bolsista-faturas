@@ -1,0 +1,9 @@
+Respostas:
+
+- A principal diferença entre a fatura "fatura_cemig.pdf" e a "fatura_cemig_convencional.pdf" é que a primeira participa do Sistema de Compensação de Energia Elétrica, ou seja, a instalação possui geração própria de energia e pode injetar energia na rede elétrica, recebendo créditos por isso. Por causa disso, aparecem itens como "Energia compensada GD II" e "Energia comp. adicional", que possuem valores negativos por que representam descontos devido a energia gerada pelo consumidor. Já na fatura convencional aparece basicamente apenas o item "Energia Elétrica" pois toda a energia consumida vem diretamente da rede da distribuidora e não há compensação de créditos.
+
+- Na seção "Valores Faturados" da fatura são apresentados os itens que compõem o valor final da conta. A "Energia Elétrica" representa a quantidade de energia efetivamente cobrada da rede. Já "Energia compensada GD II" e "Energia comp. adicional" aparecem com valores negativos porque representam créditos de energia que reduzem o valor da conta. Também aparecem outros itens como o "Bônus Itaipu", que é um desconto, a "Associação Combate ao Câncer", que é uma contribuição opcional, e a "Contribuição de Iluminação Pública Municipal", que é uma taxa cobrada pela prefeitura. 
+
+- Considerando que a instalação participa do Sistema de Compensação de Energia Elétrica, a informação mais importante na seção "Informações Gerais" é o saldo atual de geração, que indica quantos kWh de crédito de energia ainda estão disponíveis para compensar consumos futuros. Esse saldo é gerado quando a instalação produz mais energia do que consome e envia o excedente para a rede elétrica.
+
+- De acordo com o "Histórico de Consumo" da fatura, o consumo da instalação no mês de julho de 2023 foi de 199 kWh.
